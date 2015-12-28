@@ -5,7 +5,7 @@ Welcome to the deanzhou.github.io wiki!
 > 对redis集群槽位迁移机制的研究。适合DBA及开发人员查阅。
 
 ### 1.背景介绍
-20151208下午对个人中心的redis集群进行扩容时遇到故障。(http://dba.kgidc.cn/%E6%9E%B6%E6%9E%84%E6%96%B9%E6%A1%88/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83-redis3.0%E9%83%A8%E7%BD%B2)</br>
+20151208下午对个人中心的redis集群进行扩容时遇到故障。
 
 * 10.1.3.48的主机IO上升，达到100%
 * 10.1.3.48的主机内存上升，超过了设置的最大内存20G
