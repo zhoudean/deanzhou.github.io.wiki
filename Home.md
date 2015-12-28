@@ -12,10 +12,7 @@
 KMC监控如下：
 
 12月8日 14点20分开始做分片迁移，内存开始急剧上升
-<img src="http://10.16.4.30:8088/deanzhou/redis_breakdown/redis_memory.png" alt="BBS" title="BBS" width="800">
-
 当时的IO情况也是逐渐恶化
-<img src="http://10.16.4.30:8088/deanzhou/redis_breakdown/redis_io.png" alt="BBS" title="BBS" width="800">
 
 ### 2. 问题分析
 * 针对当时内存急剧上升，可以定位为迁移过程导致，而并非业务写入引起，迁移中会将源节点的槽位和对应的key值迁出，并同时DEL迁移出的KEY，具体可以参看：[Redis集群迁移原理](http://www.redis.io/commands/cluster-setslot)</br>
