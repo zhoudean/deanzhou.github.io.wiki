@@ -1,4 +1,3 @@
-Welcome to the deanzhou.github.io wiki!
 | 日期 | 作者 | 补充REDIS集群项目 |
 | ---  | --- | --- |
 | 20151210 | 周国忠 | 关于迁移槽位问题 |
